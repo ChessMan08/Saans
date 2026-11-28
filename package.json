@@ -1,0 +1,33 @@
+{
+  "name": "saans",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saans: a GenAI assistant that turns live smog data into a low-emission daily routine, indoor air hacks and sustainable swaps for your family, with the impact of every choice explained.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check:ai": "node scripts/check-ai.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "typescript": "6.0.3",
+    "vitest": "5.1.1"
+  }
+}
