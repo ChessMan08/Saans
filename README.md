@@ -4,7 +4,8 @@
 
 ## What it does
 
-| Functionalities |
+| Functionalities | In Saans |
+|---|---|
 | Tailored to location | Live PM2.5 / PM10 / AQI for any place (search or "use my location"), India AQI (CPCB) alongside US AQI |
 | Low-emission daily routines | A 24-hour window chart: when to air out, when to keep sealed, the cleanest hour to be outdoors; commute swaps (bus, carpool, walk or cycle) |
 | Indoor air quality hacks | Indoor PM2.5 model for your home (windows, cooking, incense, purifier), Corsi-Rosenthal box, sealing, damp-mopping |
