@@ -1,10 +1,10 @@
 # Saans: a smog-smart day plan for your family
 
-**Saans** (सांस, "breath") is a GenAI assistant for families and communities in cities with severe winter smog. It reads **live air data for your location**, then builds a day plan around your household: when to air out the home, when to step outside, how to clean your indoor air and which swaps help the city. Every choice shows its **direct, quantified impact**.
+**Saans** is a GenAI assistant for families and communities in cities with severe winter smog. It reads **live air data for your location**, then builds a day plan around your household: when to air out the home, when to step outside, how to clean your indoor air and which swaps help the city. Every choice shows its **direct, quantified impact**.
 
-## What it does (mapped to the challenge)
+## What it does
 
-| Challenge requirement | In Saans |
+| Functionalities |
 |---|---|
 | Tailored to location | Live PM2.5 / PM10 / AQI for any place (search or "use my location"), India AQI (CPCB) alongside US AQI |
 | Low-emission daily routines | A 24-hour window chart: when to air out, when to keep sealed, the cleanest hour to be outdoors; commute swaps (bus, carpool, walk or cycle) |
@@ -65,13 +65,6 @@ Saans gives general guidance, not medical advice.
 ```bash
 npm install
 npm run dev          # http://localhost:3000
-```
-
-Live air data needs no key. For the Gemini-written plan, add a free key from <https://aistudio.google.com/apikey>:
-
-```bash
-cp .env.example .env.local    # set GEMINI_API_KEY
-npm run check:ai              # optional: verifies your key and model
 ```
 
 **Deploy on Vercel:** import the repository and, optionally, add `GEMINI_API_KEY` under Settings, Environment Variables. No other configuration is needed.
